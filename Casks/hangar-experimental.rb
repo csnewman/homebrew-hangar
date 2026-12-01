@@ -7,8 +7,8 @@
 #   brew trust --cask csnewman/hangar/hangar-experimental
 #   brew install --cask hangar-experimental
 cask "hangar-experimental" do
-  version "0.1.10"
-  sha256 "2ee6ee42b93e3ad7a528448b5af5a837b0992c3919060ec62573100d009c9a1e"
+  version "0.1.12"
+  sha256 "121c042e5f7da861da36b427d1d58a092bb0bfc8950b0f0f8b8ef1824d4b8f75"
 
   url "https://github.com/csnewman/hangar/releases/download/app-v#{version}/Hangar-Experimental-#{version}-mac.zip"
   name "Hangar Experimental"
